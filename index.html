@@ -57,8 +57,21 @@
         </div>
     </section>
 
+    <div id="donation-modal" class="modal">
+    <div class="modal-content">
+        <span class="close-btn" onclick="closeModal()">&times;</span>
+        <h3>ادعم هذا المشروع</h3>
+        <p>أدخل المبلغ الذي ترغب في المساهمة به:</p>
+        <input type="number" id="modal-amount-input" placeholder="المبلغ بالجنيه" min="1">
+        <div class="modal-actions">
+            <button onclick="confirmDonation()">تأكيد الدعم</button>
+            <button class="cancel-btn" onclick="closeModal()">إلغاء</button>
+        </div>
+    </div>
+</div>
+
     <script src="./script.js"></script>
-    
+
 </body>
 
 </html>
