@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="ar" dir="rtl">
 
 <head>
@@ -9,22 +10,21 @@
 </head>
 
 <body>
+
     <header>
         <h2>منصة استثمار</h2>
         <nav>
             <button>الرئيسية</button>
             <button>المشاريع</button>
             <button>المحفظة</button>
-            <button>تسجيل دخول</button>
+            <button>تسجيل الدخول</button>
         </nav>
     </header>
 
-    <hr>
-
     <section>
-        <h1>استثمر في المستقبل او نمي مشروعك اليوم</h1>
-        <p>منصة ذكية تربط اصحاب المشاريع الصغيرة بالمستثمرين لتقديم تمويل ميسر وتمويل جماعي امن.</p>
-        <button>ابدأ الاستثمار الأن</button>
+        <h2>استثمر في المستقبل أو نمي مشروعك اليوم</h2>
+        <p>منصة ذكية تربط أصحاب المشاريع الصغيرة بالمستثمرين لتقديم تمويل ميسر وتمويل جماعي آمن.</p>
+        <button>ابدأ الاستثمار الآن</button>
         <button>أضف مشروعك</button>
     </section>
 
@@ -33,26 +33,32 @@
     <section>
         <h2>المشاريع المتاحة للتمويل</h2>
         <div class="card-container">
+
             <div class="card">
                 <h3>مشروع: تطبيق توصيل الطلبات الذكي</h3>
                 <p>هدف التمويل: 50,000 جنيه</p>
-                <p>تم جمع: 20,000 جنيه (40%)</p>
+                <p id="text-1">تم جمع: 20,000 جنيه (40%)</p>
                 <div class="progress-bar">
-                    <div class="progress-fill" style="width: 40%;"></div>
+                    <div id="progress-1" class="progress-fill" style="width: 40%;"></div>
                 </div>
-                <button>ادعم هذا المشروع</button>
+                <button onclick="donateToProject('text-1', 'progress-1', 20000, 50000)">ادعم هذا المشروع</button>
             </div>
+
             <div class="card">
                 <h3>مشروع: متجر إلكتروني للمنتجات اليدوية</h3>
                 <p>هدف التمويل: 150,000 جنيه</p>
-                <p>تم جمع: 90,000 جنيه (60%)</p>
+                <p id="text-2">تم جمع: 90,000 جنيه (60%)</p>
                 <div class="progress-bar">
-                    <div class="progress-fill" style="width: 60%;"></div>
+                    <div id="progress-2" class="progress-fill" style="width: 60%;"></div>
                 </div>
-                <button>ادعم هذا المشروع</button>
+                <button onclick="donateToProject('text-2', 'progress-2', 90000, 150000)">ادعم هذا المشروع</button>
             </div>
+
         </div>
     </section>
+
+    <script src="./script.js"></script>
+    
 </body>
 
 </html>
