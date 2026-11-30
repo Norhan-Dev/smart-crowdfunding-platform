@@ -1,3 +1,7 @@
+<?php
+session_start();
+?>
+
 <!DOCTYPE html>
 
 <html lang="ar" dir="rtl">
@@ -17,7 +21,12 @@
             <button>الرئيسية</button>
             <button>المشاريع</button>
             <button>المحفظة</button>
-            <button>تسجيل الدخول</button>
+            <?php if (isset($_SESSION['user_id'])): ?>
+                <span style="color: #38bdf8; margin-left: 10px;">أهلاً، <?php echo htmlspecialchars($_SESSION['first_name']); ?></span>
+                <a href="logout.php"><button>تسجيل الخروج</button></a>
+            <?php else: ?>
+                <a href="login.php"><button>تسجيل الدخول</button></a>
+            <?php endif; ?>
         </nav>
     </header>
 
